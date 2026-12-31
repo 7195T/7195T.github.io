@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#fafaf8" />
-  <meta name="description" content="Tang Zijie (唐子杰) — Telecommunications Engineering undergraduate at Beijing University of Posts and Telecommunications, building towards AI, Large Language Models, and Agent systems." />
-  <title>TANG ZIJIE. — Building towards intelligent systems.</title>
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Zijie Tang (唐子杰) — B.Eng. candidate in Information and Communication Engineering at Beijing University of Posts and Telecommunications. Interested in LLMs, Agent Memory, Agent Reasoning, and Deep Learning." />
+  <title>Zijie Tang (唐子杰) — Academic Homepage</title>
   <link rel="canonical" href="https://7195t.github.io/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Tang Zijie",
+    "name": "Zijie Tang",
     "alternateName": "唐子杰",
     "email": "tangzijie_hebe@163.com",
     "url": "https://7195t.github.io/",
@@ -25,205 +25,211 @@
       "@type": "CollegeOrUniversity",
       "name": "Beijing University of Posts and Telecommunications"
     },
-    "knowsAbout": ["Large Language Models", "Agent Memory", "Agent Reasoning", "Machine Learning", "Deep Learning"]
+    "knowsAbout": ["Large Language Models", "Agent Memory", "Agent Reasoning", "Deep Learning", "Machine Learning"]
   }
   </script>
 </head>
 <body id="top">
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Tang Zijie — home">TANG ZIJIE<span class="brand-cn">唐子杰</span></a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
+      <a class="brand" href="index.html">Zijie Tang <span class="brand-cn">唐子杰</span></a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
         <a href="#research">Research</a>
-        <a href="#contact">Contact</a>
+        <a href="#projects">Projects</a>
+        <a href="blog.html">Blog</a>
+        <a href="cv.html">CV</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main class="container">
     <!-- Hero -->
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">BUPT <span class="dash">·</span> B.Eng. Information &amp; Communication Engineering</p>
-        <h1 class="hero-title">TANG ZIJIE.</h1>
-        <p class="hero-tagline">Building towards intelligent systems.</p>
-        <div class="hero-intro">
-          <p class="hero-cn">你好，我是唐子杰。</p>
-          <p class="hero-path">Telecommunications Engineering <span class="arrow">→</span> AI / LLM / Agent</p>
-          <p class="hero-desc">I am an undergraduate at Beijing University of Posts and Telecommunications, trained in communications and computing systems. My work is moving toward large language models, agent memory and reasoning, and deep learning — from machine learning pipelines to LLM-based Agent engineering.</p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#projects">Explore Projects <span aria-hidden="true">→</span></a>
-            <a class="btn btn-text" href="https://github.com/7195T" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="portrait">
+        <div class="photo-placeholder" role="img" aria-label="Personal photo placeholder">
+          <span>Photo placeholder</span>
+          <small>To be added</small>
         </div>
-        <div class="hero-meta">
-          <div><span class="meta-key">Education</span><span class="meta-val">BUPT · 2022 — 2026</span></div>
-          <div><span class="meta-key">Direction</span><span class="meta-val">LLM · Agent · Deep Learning</span></div>
-          <div><span class="meta-key">Location</span><span class="meta-val">Beijing, China</span></div>
-        </div>
+      </div>
+      <div class="hero-info">
+        <h1 id="hero-name">Zijie Tang <span class="cn">唐子杰</span></h1>
+        <p class="affiliation">B.Eng. Candidate in Information and Communication Engineering<br />Beijing University of Posts and Telecommunications (BUPT)</p>
+        <p class="hero-bio">I am an undergraduate student in telecommunications engineering, developing toward artificial intelligence, large language models, and Agent engineering. My interests include Agent memory, Agent reasoning, and deep learning, with a focus on careful, end-to-end system implementation.</p>
+        <p class="hero-cn">北京邮电大学信息与通信工程专业本科，正在向人工智能、大语言模型与 Agent 工程方向发展。</p>
+        <p class="hero-links">
+          <a href="https://github.com/7195T" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="sep">·</span>
+          <a href="mailto:tangzijie_hebe@163.com">Email</a>
+          <span class="sep">·</span>
+          <a href="cv.html">CV</a>
+        </p>
       </div>
     </section>
 
-    <!-- About -->
+    <!-- About Me -->
     <section class="section" id="about">
-      <div class="container section-grid">
-        <div class="section-label"><span class="section-num">01</span><span>About Me</span></div>
-        <div class="section-content">
-          <h2 class="lead">A communications engineer learning to build intelligent systems.</h2>
-          <p>My foundation is in information and communication engineering: data structures, computer networks, signals and systems, digital system design, and computer organization. That systems-oriented training shapes how I approach AI — I care about the full pipeline, from data collection and preprocessing to modeling, evaluation, and maintainable implementation.</p>
-          <p>Currently I am focused on how language models manage context and memory over multi-turn interactions, and how memory modules can work together with reasoning and task execution in Agent systems. I also have hands-on experience with ensemble regression, computer vision, and FPGA-embedded development.</p>
-          <p class="cn-note">北京邮电大学信息与通信工程专业本科，正在向人工智能、大语言模型与 Agent 工程方向发展。关注 Agent Memory、Agent Reasoning 与深度学习，习惯以工程化方式验证想法，注重代码质量与持续积累。</p>
-        </div>
-      </div>
+      <h2>About Me</h2>
+      <p>My undergraduate training is in information and communication engineering at BUPT, covering data structures, computer networks, signals and systems, digital system design, and computer organization. Alongside this foundation, I have built projects in machine learning, computer vision, and game systems, and I am now moving toward LLM-based Agent engineering.</p>
+      <p>At this stage I am a student learner rather than an established researcher. I approach AI systems from an engineering perspective: understanding the data pipeline, evaluating results carefully, and writing maintainable code. I use AI-assisted tools in development while paying attention to correctness and reproducibility.</p>
+      <p class="cn">本科阶段以通信与计算机系统为基础，逐步转向机器学习与大语言模型方向；目前以学习和工程实践为主，尚无论文发表。</p>
     </section>
 
     <!-- Education -->
-    <section class="section section--white" id="education">
-      <div class="container section-grid">
-        <div class="section-label"><span class="section-num">02</span><span>Education</span></div>
-        <div class="section-content">
-          <div class="edu-head">
-            <h2>Beijing University of Posts and Telecommunications</h2>
-            <p class="edu-cn">北京邮电大学 · 信息与通信工程专业 · 本科</p>
-            <p class="edu-period">B.Eng. in Information and Communication Engineering <span class="dash">·</span> 2022.09 — 2026.06</p>
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <strong>Beijing University of Posts and Telecommunications</strong>
+            <span class="cn">北京邮电大学</span>
           </div>
-
-          <div class="edu-detail">
-            <div class="edu-block">
-              <h3>Core Coursework</h3>
-              <p>Data Structures, Computer Networks, Computer Organization and Applications, Digital System Design, Electronic Circuit Lab, Signals and Systems, Engineering Mathematics</p>
-            </div>
-            <div class="edu-block">
-              <h3>Honors</h3>
-              <ul class="honors">
-                <li><span>2025</span><div>First Prize, Beijing Regional — 18th China Collegiate Computer Design Competition <em>中国大学生计算机设计大赛北京市一等奖</em></div></li>
-                <li><span>2024</span><div>Second Prize, Beijing Regional — Higher Education Press Cup, National Undergraduate Mathematical Contest in Modeling <em>高教社杯全国大学生数学建模竞赛北京市二等奖</em></div></li>
-                <li><span>—</span><div>University Third-Class Scholarship <em>校三等奖学金</em> <span class="subtle">· CET-4 / CET-6</span></div></li>
-              </ul>
-            </div>
-          </div>
+          <span class="entry-date">2022.09 — 2026.06</span>
         </div>
+        <p>B.Eng. in Information and Communication Engineering <span class="cn">信息与通信工程专业 · 本科</span></p>
+        <p class="entry-note"><strong>Core coursework:</strong> Data Structures, Computer Networks, Computer Organization and Applications, Digital System Design, Electronic Circuit Lab, Signals and Systems, Engineering Mathematics</p>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section class="section" id="projects">
-      <div class="container section-grid">
-        <div class="section-label"><span class="section-num">03</span><span>Selected Projects</span></div>
-        <div class="section-content">
-          <h2 class="lead">From memory mechanisms to applied machine learning.</h2>
-          <p class="section-intro">Four projects spanning Agent systems, predictive modeling, computer vision, and game engineering. Select a project for details, or open its repository on GitHub.</p>
-          <div class="project-grid" id="project-grid"></div>
-          <p class="projects-note"><span class="status-dot"></span><strong>In progress:</strong> LLM fine-tuning and further Agent engineering projects are being developed; repositories will be published once ready.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section section--white" id="skills">
-      <div class="container section-grid">
-        <div class="section-label"><span class="section-num">04</span><span>Technical Skills</span></div>
-        <div class="section-content">
-          <div class="skills-grid">
-            <div class="skill-col">
-              <h3>Programming Languages</h3>
-              <ul><li>Python</li><li>Java</li><li>C / C++</li><li>MATLAB</li></ul>
-            </div>
-            <div class="skill-col">
-              <h3>Machine Learning</h3>
-              <ul><li>XGBoost</li><li>AdaBoost</li><li>Random Forest</li><li>Stacking Ensemble</li><li>Feature Engineering</li><li>Model Evaluation</li></ul>
-            </div>
-            <div class="skill-col">
-              <h3>Large Language Models</h3>
-              <ul><li>LLM Application Development</li><li>Agent Architecture</li><li>Agent Memory</li><li>Context Management</li><li>AI-assisted Development</li></ul>
-            </div>
-            <div class="skill-col">
-              <h3>Development Tools</h3>
-              <ul><li>OpenCV</li><li>MediaPipe</li><li>PyQt5</li><li>FPGA Embedded Development</li><li>Git &amp; GitHub</li><li>Markdown</li></ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Research -->
+    <!-- Research Interests -->
     <section class="section" id="research">
-      <div class="container section-grid">
-        <div class="section-label"><span class="section-num">05</span><span>Research Interests</span></div>
-        <div class="section-content">
-          <h2 class="lead">Large Language Models, Agent Memory, and Agent Reasoning.</h2>
-          <div class="research-list">
-            <article>
-              <span class="research-num">01</span>
-              <h3>LLM <span class="cn-inline">大语言模型</span></h3>
-              <p>Understanding context representation, long-horizon information use, and reliable language model behavior in interactive systems.</p>
-            </article>
-            <article>
-              <span class="research-num">02</span>
-              <h3>Agent Memory <span class="cn-inline">智能体记忆</span></h3>
-              <p>Storage, retrieval, and update mechanisms for long-term memory, and their effect on context continuity across multi-turn tasks.</p>
-            </article>
-            <article>
-              <span class="research-num">03</span>
-              <h3>Agent Reasoning <span class="cn-inline">智能体推理</span></h3>
-              <p>Coordinating memory modules with planning and task execution to make Agent workflows more coherent and verifiable.</p>
-            </article>
+      <h2>Research Interests</h2>
+      <p>My current interests are in the following areas, explored through course projects and self-directed reading rather than formal publications:</p>
+      <ul class="interest-list">
+        <li><strong>LLM</strong> — Large language models, context representation, and reliable interactive behavior.</li>
+        <li><strong>Agent Memory</strong> — Storage, retrieval, and updating of long-term memory for multi-turn Agents.</li>
+        <li><strong>Agent Reasoning</strong> — Coordination between memory modules, planning, and task execution.</li>
+        <li><strong>Deep Learning</strong> — Representation learning and applied perception / prediction systems.</li>
+      </ul>
+      <p class="distinction"><strong>Completed research outcomes:</strong> None at this stage. No publications, grants, or formal research results are claimed; SpongeMem (below) is ongoing exploratory work.</p>
+    </section>
+
+    <!-- Selected Projects -->
+    <section class="section" id="projects">
+      <h2>Selected Projects</h2>
+      <p class="section-note">Project descriptions are based on my resume and coursework. The linked GitHub repositories currently contain project documentation; source code and screenshots will be added as they are organized.</p>
+
+      <div class="project-list">
+        <article class="project">
+          <div class="project-head">
+            <h3>SpongeMem <span class="status">In Progress</span></h3>
+            <span class="project-kind">Agent Memory · LLM</span>
           </div>
-        </div>
+          <p class="project-cn">基于大语言模型的 Agent 记忆机制探索（Python · 进行中）</p>
+          <p>Exploring context management and long-term memory for LLM-based Agents in multi-turn interactions: how memory items are stored, retrieved, and updated, and how memory modules coordinate with reasoning and task execution. Evaluation of context continuity and task performance is part of the ongoing work.</p>
+          <p class="tech"><strong>Tech:</strong> Python · LLM · Agent Architecture · Memory</p>
+          <div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder for SpongeMem"><span>Screenshot pending — real project screenshot to be added</span></div>
+          <p class="project-links">
+            <a href="https://github.com/7195T/SpongeMem" target="_blank" rel="noopener noreferrer">GitHub (documentation)</a>
+            <span class="sep">·</span>
+            <span class="muted">Demo: not available</span>
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Flight Fare Prediction System</h3>
+            <span class="project-kind">Machine Learning</span>
+          </div>
+          <p class="project-cn">航班票价预测系统（Python · 课程设计）</p>
+          <p>A course project for flight fare prediction. A custom crawler collected approximately 200,000 Google Flights records, followed by feature engineering and a Stacking ensemble combining XGBoost, AdaBoost, and Random Forest with XGBoost as the meta-learner. Per my resume, the test-set MAPE was kept within 10%.</p>
+          <p class="tech"><strong>Tech:</strong> Python · XGBoost · AdaBoost · Random Forest · Stacking</p>
+          <div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder for Flight Fare Prediction System"><span>Screenshot pending — real project screenshot to be added</span></div>
+          <p class="project-links">
+            <a href="https://github.com/7195T/FlightFarePrediction" target="_blank" rel="noopener noreferrer">GitHub (documentation)</a>
+            <span class="sep">·</span>
+            <span class="muted">Demo: not available</span>
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Real-Time Fitness Motion Scoring</h3>
+            <span class="project-kind">Computer Vision</span>
+          </div>
+          <p class="project-cn">智能健身动作实时评分系统（Python）</p>
+          <p>A webcam-based fitness assistant built with Python and PyQt5, integrating MediaPipe pose estimation and OpenCV real-time processing for motion standardity analysis, repetition counting, and posture anomaly alerts on pull-ups and squats.</p>
+          <p class="tech"><strong>Tech:</strong> Python · OpenCV · MediaPipe · PyQt5</p>
+          <div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder for Real-Time Fitness Motion Scoring"><span>Screenshot pending — real project screenshot to be added</span></div>
+          <p class="project-links">
+            <a href="https://github.com/7195T/FitnessScoringSystem" target="_blank" rel="noopener noreferrer">GitHub (documentation)</a>
+            <span class="sep">·</span>
+            <span class="muted">Demo: not available</span>
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Interactive Two-Player Game Engine</h3>
+            <span class="project-kind">Game Systems · Java</span>
+          </div>
+          <p class="project-cn">互动式双人闯关游戏引擎（Java）</p>
+          <p>A side-scrolling framework supporting real-time two-player cooperation and competition, with a 2D physics engine, pixel-level collision detection, progress save/load, dynamic audio, and a custom rendering pipeline for integrated graphics.</p>
+          <p class="tech"><strong>Tech:</strong> Java · 2D Physics · Collision Detection · Rendering</p>
+          <div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder for Interactive Two-Player Game Engine"><span>Screenshot pending — real project screenshot to be added</span></div>
+          <p class="project-links">
+            <a href="https://github.com/7195T/TwoPlayerGameEngine" target="_blank" rel="noopener noreferrer">GitHub (documentation)</a>
+            <span class="sep">·</span>
+            <span class="muted">Demo: not available</span>
+          </p>
+        </article>
       </div>
+
+      <p class="distinction"><strong>Upcoming work (In Progress):</strong> LLM fine-tuning and further Agent projects are being explored; no repository or results are published yet.</p>
+    </section>
+
+    <!-- Honors & Awards -->
+    <section class="section" id="honors">
+      <h2>Honors &amp; Awards</h2>
+      <ul class="record-list">
+        <li><span class="record-date">2025</span><span>First Prize, Beijing Regional — 18th China Collegiate Computer Design Competition <span class="cn">第18届中国大学生计算机设计大赛北京市一等奖</span></span></li>
+        <li><span class="record-date">2024</span><span>Second Prize, Beijing Regional — Higher Education Press Cup, National Undergraduate Mathematical Contest in Modeling <span class="cn">高教社杯全国大学生数学建模竞赛北京市二等奖</span></span></li>
+        <li><span class="record-date">—</span><span>University Third-Class Scholarship <span class="cn">校三等奖学金</span> · CET-4 / CET-6</span></li>
+        <li><span class="record-date">—</span><span>Outstanding Social Practice Team (school level) <span class="cn">院级优秀社会实践团队项目</span></span></li>
+      </ul>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <dt>Programming Languages</dt>
+        <dd>Python, Java, C / C++, MATLAB</dd>
+        <dt>Machine Learning</dt>
+        <dd>XGBoost, AdaBoost, Random Forest, Stacking Ensemble, Feature Engineering, Model Evaluation</dd>
+        <dt>Large Language Models</dt>
+        <dd>LLM Application Development, Agent Architecture, Agent Memory, Context Management, AI-assisted Development</dd>
+        <dt>Development Tools</dt>
+        <dd>OpenCV, MediaPipe, PyQt5, FPGA Embedded Development, Git &amp; GitHub, Markdown</dd>
+      </dl>
+    </section>
+
+    <!-- Beyond Academics -->
+    <section class="section" id="beyond">
+      <h2>Beyond Academics</h2>
+      <p>Outside coursework, I have taken part in student organizations and team activities at BUPT: member of the core group of the University Physics Academic Society <span class="cn">校物理学术社中心组</span>, publicity member of the college volunteer association <span class="cn">院阳光志协宣传部</span>, and member of the college arts &amp; sports department, dance team, and long-distance running club <span class="cn">院文体部、院舞蹈队、校长跑社</span>.</p>
+      <p>I enjoy physics, dance, and long-distance running, and value the collaboration and persistence that come with team projects and volunteering.</p>
     </section>
 
     <!-- Contact -->
-    <section class="section section--white" id="contact">
-      <div class="container section-grid">
-        <div class="section-label"><span class="section-num">06</span><span>Contact</span></div>
-        <div class="section-content">
-          <h2 class="lead">Open to research discussions, collaboration, and opportunities in AI engineering.</h2>
-          <div class="contact-list">
-            <div class="contact-row">
-              <span class="contact-key">Email</span>
-              <a class="contact-val" href="mailto:tangzijie_hebe@163.com">tangzijie_hebe@163.com <span aria-hidden="true">↗</span></a>
-            </div>
-            <div class="contact-row">
-              <span class="contact-key">GitHub</span>
-              <a class="contact-val" href="https://github.com/7195T" target="_blank" rel="noopener noreferrer">github.com/7195T <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Feel free to reach out regarding coursework projects, Agent engineering, or future opportunities.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:tangzijie_hebe@163.com">tangzijie_hebe@163.com</a></li>
+        <li><span>GitHub</span><a href="https://github.com/7195T" target="_blank" rel="noopener noreferrer">https://github.com/7195T</a></li>
+        <li><span>CV</span><a href="cv.html">Public CV (HTML)</a></li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> TANG ZIJIE · 唐子杰</p>
-      <p class="footer-note">Static HTML / CSS / JS · GitHub Pages</p>
+      <p>© <span id="year">2026</span> Zijie Tang · 唐子杰</p>
+      <p><a href="#top">Back to top ↑</a></p>
     </div>
   </footer>
-
-  <!-- Lightweight project detail dialog -->
-  <dialog class="detail-dialog" id="project-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-head">
-      <span class="dialog-kicker" id="dialog-kicker"></span>
-      <button type="button" class="dialog-close" id="dialog-close" aria-label="Close details">Close</button>
-    </div>
-    <h2 id="dialog-title"></h2>
-    <p class="dialog-cn" id="dialog-cn"></p>
-    <p class="dialog-desc" id="dialog-desc"></p>
-    <div class="dialog-meta">
-      <div><span class="meta-key">Status</span><span class="meta-val" id="dialog-status"></span></div>
-      <div><span class="meta-key">Tech</span><span class="meta-val" id="dialog-stack"></span></div>
-      <div><span class="meta-key">Repository</span><span class="meta-val" id="dialog-repo-text"></span></div>
-    </div>
-    <div class="dialog-actions">
-      <a class="btn btn-solid" id="dialog-repo" href="#" target="_blank" rel="noopener noreferrer">View Repository <span aria-hidden="true">↗</span></a>
-      <button type="button" class="btn btn-text" id="dialog-dismiss">Back to page</button>
-    </div>
-  </dialog>
 
   <script src="script.js"></script>
 </body>
