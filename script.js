@@ -1,9 +1,7 @@
 /* ============================================================
-   Site data & interactions
-   To change a project's repository link, edit `repo` below.
+   Project data & lightweight interactions
+   Update `repo` / `repoNote` below when code is pushed to GitHub.
    ============================================================ */
-
-const PROFILE_URL = "https://github.com/7195T";
 
 const PROJECTS = [
   {
@@ -12,23 +10,27 @@ const PROJECTS = [
     kind: "LLM · Agent",
     status: "In Progress",
     description:
-      "Exploring context management and long-term memory for LLM-based Agents in multi-turn interactions. Designing storage, retrieval, and update mechanisms for memory items and evaluating how memory modules coordinate with reasoning and task execution.",
-    highlight: "Focus: context continuity · memory retrieval · Agent reasoning",
-    stack: ["Python", "LLM", "Agent", "Memory"],
+      "Exploring context management and long-term memory for LLM-based Agents in multi-turn interactions: how memory is stored, retrieved, and updated, and how it coordinates with reasoning and task execution.",
+    detail:
+      "面向多轮交互场景下 Agent 的上下文管理与长期记忆需求，基于大语言模型构建 Agent 基础架构，围绕记忆信息的存储、检索与更新机制开展设计与实践，探索记忆模块与 Agent 推理、任务执行流程的协同方式，并通过多轮交互任务评估记忆机制对上下文连续性及任务执行效果的影响。",
+    stack: "Python · LLM · Agent Architecture · Memory",
     repo: "https://github.com/7195T/SpongeMem",
-    repoName: "7195T/SpongeMem"
+    repoName: "7195T/SpongeMem",
+    repoNote: "Documentation only · implementation in progress"
   },
   {
-    title: "Flight Fare Prediction",
-    cn: "航班票价预测系统 · 课程设计",
+    title: "Flight Fare Prediction System",
+    cn: "航班票价预测系统（课程设计）",
     kind: "Machine Learning",
     status: "",
     description:
-      "End-to-end fare prediction pipeline: a custom crawler collected ~200,000 Google Flights records, followed by feature engineering and a Stacking ensemble regression model with XGBoost, AdaBoost, and Random Forest (XGBoost as meta-learner).",
-    highlight: "Result: test-set MAPE < 10% on ~200k records",
-    stack: ["Python", "XGBoost", "AdaBoost", "Random Forest", "Stacking"],
+      "A Stacking ensemble regression pipeline built on ~200,000 Google Flights records collected with a custom crawler, combining XGBoost, AdaBoost, and Random Forest with XGBoost as the meta-learner.",
+    detail:
+      "基于机器学习构建航班票价预测系统：开发定制化爬虫定向采集 Google Flights 航班信息约 20 万条；基于 XGBoost、AdaBoost 和 Random Forest 构建 Stacking 集成回归模型，以 XGBoost 作为元学习器，并通过特征工程与参数调优优化预测性能。简历记录的测试集 MAPE 控制在 10% 以内。",
+    stack: "Python · XGBoost · AdaBoost · Random Forest · Stacking",
     repo: "https://github.com/7195T/FlightFarePrediction",
-    repoName: "7195T/FlightFarePrediction"
+    repoName: "7195T/FlightFarePrediction",
+    repoNote: "Documentation only · source code to be published"
   },
   {
     title: "Real-Time Fitness Motion Scoring",
@@ -36,11 +38,13 @@ const PROJECTS = [
     kind: "Computer Vision",
     status: "",
     description:
-      "A webcam-based fitness assistant built with Python and PyQt5, integrating MediaPipe pose estimation with OpenCV real-time processing for standardity analysis, repetition counting, and posture anomaly alerts on pull-ups and squats.",
-    highlight: "Features: live pose analysis · rep counting · anomaly alerts",
-    stack: ["Python", "MediaPipe", "OpenCV", "PyQt5"],
+      "A Python and PyQt5 desktop application integrating MediaPipe pose estimation and OpenCV for real-time motion standardity analysis, repetition counting, and posture alerts on pull-ups and squats.",
+    detail:
+      "基于计算机视觉的健身辅助系统，采用 Python 开发并结合 PyQt5 实现跨平台图形界面，集成 MediaPipe 人体姿态识别引擎与 OpenCV 实时图像处理技术。通过摄像头实时捕捉用户动作，实现健身动作标准度分析、运动计数、姿态异常预警，支持引体向上与深蹲等常见运动的智能评估。",
+    stack: "Python · OpenCV · MediaPipe · PyQt5",
     repo: "https://github.com/7195T/FitnessScoringSystem",
-    repoName: "7195T/FitnessScoringSystem"
+    repoName: "7195T/FitnessScoringSystem",
+    repoNote: "Documentation only · source code to be published"
   },
   {
     title: "Interactive Two-Player Game Engine",
@@ -48,17 +52,17 @@ const PROJECTS = [
     kind: "Game Systems · Java",
     status: "",
     description:
-      "A side-scrolling framework supporting real-time two-player cooperation and competition. Implements a 2D physics engine with pixel-level collision detection, save/load, dynamic audio, and a custom rendering pipeline for smooth performance on integrated graphics.",
-    highlight: "Engineering: pixel-level collision · custom rendering pipeline",
-    stack: ["Java", "Physics Engine", "Collision Detection", "Rendering"],
+      "A side-scrolling framework supporting real-time two-player cooperation and competition, with a 2D physics engine, pixel-level collision detection, save/load, and a custom rendering pipeline.",
+    detail:
+      "设计并实现了一套高互动性的横版闯关游戏框架，支持双人实时协作与竞技模式。系统集成物理引擎与碰撞检测算法，实现角色跳跃、攻击、道具交互等行为，支持游戏进度实时存档/加载与音效动态适配；通过自定义渲染管线优化图形性能，在集成显卡设备上保持流畅运行，角色碰撞检测精度达像素级。",
+    stack: "Java · 2D Physics · Collision Detection · Rendering",
     repo: "https://github.com/7195T/TwoPlayerGameEngine",
-    repoName: "7195T/TwoPlayerGameEngine"
+    repoName: "7195T/TwoPlayerGameEngine",
+    repoNote: "Documentation only · source code to be published"
   }
 ];
 
-const GITHUB_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>';
-
-function escapeHtml(str) {
+function esc(str) {
   return String(str).replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[c]);
@@ -67,142 +71,60 @@ function escapeHtml(str) {
 function renderProjects() {
   const grid = document.getElementById("project-grid");
   if (!grid) return;
-  grid.innerHTML = PROJECTS.map((p) => `
-    <article class="card project-card reveal">
+  grid.innerHTML = PROJECTS.map((p, i) => `
+    <article class="project-card">
       <div class="project-top">
-        <div class="project-meta">
-          <span class="project-kind">${escapeHtml(p.kind)}</span>
-          ${p.status ? `<span class="project-status">${escapeHtml(p.status)}</span>` : ""}
-        </div>
-        <h3>${escapeHtml(p.title)}</h3>
-        <p class="project-cn">${escapeHtml(p.cn)}</p>
-        <p class="project-desc">${escapeHtml(p.description)}</p>
-        <p class="project-highlight">${escapeHtml(p.highlight)}</p>
+        <span class="project-index">${String(i + 1).padStart(2, "0")}</span>
+        <span class="project-kind">${esc(p.kind)}</span>
+        ${p.status ? `<span class="project-status">${esc(p.status)}</span>` : ""}
       </div>
-      <div class="project-body">
-        <div class="chip-list">${p.stack.map((s) => `<span class="chip">${escapeHtml(s)}</span>`).join("")}</div>
-        <div class="project-footer">
-          <a class="repo-link" href="${escapeHtml(p.repo)}" target="_blank" rel="noopener noreferrer" aria-label="View ${escapeHtml(p.title)} repository on GitHub">
-            ${GITHUB_ICON}<span>View Repository</span><span aria-hidden="true">↗</span>
-          </a>
-          <span class="repo-name">${escapeHtml(p.repoName)}</span>
-        </div>
+      <h3>${esc(p.title)}</h3>
+      <p class="project-cn">${esc(p.cn)}</p>
+      <p class="project-desc">${esc(p.description)}</p>
+      <p class="project-stack">${esc(p.stack)}</p>
+      <div class="project-actions">
+        <button type="button" class="project-link" data-project="${i}">View details</button>
+        <a class="project-link project-link--quiet" href="${esc(p.repo)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </article>
   `).join("");
 }
 
-function setupReveal() {
-  const items = document.querySelectorAll(".reveal");
-  if (!("IntersectionObserver" in window)) {
-    items.forEach((el) => el.classList.add("is-visible"));
-    return;
-  }
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
-  items.forEach((el) => observer.observe(el));
-}
+function setupDialog() {
+  const dialog = document.getElementById("project-dialog");
+  if (!dialog || !dialog.showModal) return;
 
-function setupNeuralCanvas() {
-  const canvas = document.getElementById("neural-canvas");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
+  const fields = {
+    kicker: document.getElementById("dialog-kicker"),
+    title: document.getElementById("dialog-title"),
+    cn: document.getElementById("dialog-cn"),
+    desc: document.getElementById("dialog-desc"),
+    status: document.getElementById("dialog-status"),
+    stack: document.getElementById("dialog-stack"),
+    repoText: document.getElementById("dialog-repo-text"),
+    repo: document.getElementById("dialog-repo")
+  };
 
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let width = 0, height = 0, nodes = [], raf = null, visible = true;
+  document.getElementById("project-grid").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-project]");
+    if (!btn) return;
+    const p = PROJECTS[Number(btn.dataset.project)];
+    if (!p) return;
+    fields.kicker.textContent = p.kind;
+    fields.title.textContent = p.title;
+    fields.cn.textContent = p.cn;
+    fields.desc.textContent = p.detail;
+    fields.status.textContent = p.status ? p.status : "Completed coursework / personal project";
+    fields.stack.textContent = p.stack;
+    fields.repoText.textContent = p.repoName + " — " + p.repoNote;
+    fields.repo.href = p.repo;
+    dialog.showModal();
+  });
 
-  function resize() {
-    const rect = canvas.getBoundingClientRect();
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    width = rect.width;
-    height = rect.height;
-    canvas.width = Math.round(width * dpr);
-    canvas.height = Math.round(height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    const count = Math.max(18, Math.min(34, Math.round((width * height) / 11000)));
-    nodes = Array.from({ length: count }, (_, i) => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      vx: (Math.random() - 0.5) * (reducedMotion ? 0 : 0.22),
-      vy: (Math.random() - 0.5) * (reducedMotion ? 0 : 0.22),
-      r: i % 5 === 0 ? 3.2 : 1.9,
-      accent: i % 4 === 0
-    }));
-    draw();
-  }
-
-  function draw() {
-    ctx.clearRect(0, 0, width, height);
-    const maxDist = Math.min(135, width * 0.32);
-
-    for (let i = 0; i < nodes.length; i++) {
-      const a = nodes[i];
-      for (let j = i + 1; j < nodes.length; j++) {
-        const b = nodes[j];
-        const dx = a.x - b.x, dy = a.y - b.y;
-        const dist = Math.hypot(dx, dy);
-        if (dist < maxDist) {
-          const alpha = (1 - dist / maxDist) * 0.28;
-          ctx.strokeStyle = `rgba(56, 189, 248, ${alpha.toFixed(3)})`;
-          ctx.lineWidth = 0.85;
-          ctx.beginPath();
-          ctx.moveTo(a.x, a.y);
-          ctx.lineTo(b.x, b.y);
-          ctx.stroke();
-        }
-      }
-    }
-    for (const n of nodes) {
-      ctx.beginPath();
-      ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-      ctx.fillStyle = n.accent ? "rgba(129, 140, 248, 0.9)" : "rgba(125, 211, 252, 0.85)";
-      ctx.fill();
-      if (n.accent) {
-        ctx.beginPath();
-        ctx.arc(n.x, n.y, n.r * 2.8, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(129, 140, 248, 0.1)";
-        ctx.fill();
-      }
-    }
-  }
-
-  function tick() {
-    if (!visible || reducedMotion) { raf = null; return; }
-    for (const n of nodes) {
-      n.x += n.vx;
-      n.y += n.vy;
-      if (n.x < 0 || n.x > width) n.vx *= -1;
-      if (n.y < 0 || n.y > height) n.vy *= -1;
-      n.x = Math.max(0, Math.min(width, n.x));
-      n.y = Math.max(0, Math.min(height, n.y));
-    }
-    draw();
-    raf = requestAnimationFrame(tick);
-  }
-
-  resize();
-  if (!reducedMotion) {
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver((entries) => {
-        visible = entries[0].isIntersecting;
-        if (visible && !raf) raf = requestAnimationFrame(tick);
-      }, { threshold: 0.05 }).observe(canvas);
-    }
-    raf = requestAnimationFrame(tick);
-  }
-
-  let resizeTimer;
-  window.addEventListener("resize", () => {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(resize, 140);
+  document.getElementById("dialog-close").addEventListener("click", () => dialog.close());
+  document.getElementById("dialog-dismiss").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => {
+    if (e.target === dialog) dialog.close();
   });
 }
 
@@ -215,14 +137,13 @@ function setupNavActive() {
       if (!entry.isIntersecting) return;
       links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
     });
-  }, { rootMargin: "-35% 0px -55% 0px" });
+  }, { rootMargin: "-30% 0px -60% 0px" });
   sections.forEach((s) => observer.observe(s));
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   renderProjects();
-  setupReveal();
-  setupNeuralCanvas();
+  setupDialog();
   setupNavActive();
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
