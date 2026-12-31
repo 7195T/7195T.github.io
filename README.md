@@ -1,6 +1,6 @@
 # TANG ZIJIE. — Personal Homepage
 
-Minimal editorial personal homepage for Tang Zijie (唐子杰), hosted with GitHub Pages at <https://7195T.github.io>.
+Minimal editorial personal homepage for Tang Zijie (唐子杰), hosted with GitHub Pages at <https://7195t.github.io/>.
 
 ## Structure
 

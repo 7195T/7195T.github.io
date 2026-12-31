@@ -79,9 +79,9 @@ function renderProjects() {
         ${p.status ? `<span class="project-status">${esc(p.status)}</span>` : ""}
       </div>
       <h3>${esc(p.title)}</h3>
+      <p class="project-stack">${esc(p.stack)}</p>
       <p class="project-cn">${esc(p.cn)}</p>
       <p class="project-desc">${esc(p.description)}</p>
-      <p class="project-stack">${esc(p.stack)}</p>
       <div class="project-actions">
         <button type="button" class="project-link" data-project="${i}">View details</button>
         <a class="project-link project-link--quiet" href="${esc(p.repo)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
